@@ -42,7 +42,7 @@ defmodule Prometheus.Mix do
       {:phoenix, "~> 1.8.5"},
       {:phoenix_ecto, "~> 4.7.0"},
       {:phoenix_pubsub, "~> 2.2.0"},
-      {:bandit, "~> 1.10.3"},
+      {:bandit, "~> 1.11.0"},
       {:corsica, "~> 2.1.3"},
 
       # * === Dependencies for serialization and deserialization === * #
