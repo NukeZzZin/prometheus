@@ -42,7 +42,7 @@ defmodule Prometheus.Mix do
       {:phoenix, "~> 1.8.5"},
       {:phoenix_ecto, "~> 4.7.0"},
       {:phoenix_pubsub, "~> 2.2.0"},
-      {:bandit, "~> 1.10.3"},
+      {:bandit, "~> 1.11.1"},
       {:corsica, "~> 2.1.3"},
 
       # * === Dependencies for serialization and deserialization === * #
@@ -54,7 +54,7 @@ defmodule Prometheus.Mix do
       {:joken, "~> 2.6.2"},
 
       # * === Dependencies for database and cache === * #
-      {:ecto_sql, "~> 3.13.5"},
+      {:ecto_sql, "~> 3.14.0"},
       {:postgrex, ">= 0.22.0"},
       {:nimble_pool, ">= 1.1.0"},
       {:redix, "~> 1.5.3"},
